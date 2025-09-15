@@ -1,0 +1,116 @@
+[
+  {
+    "place_id": "r1",
+    "name": "Palm & Pine Bistro",
+    "city": "Orlando, FL",
+    "lat": 28.5383,
+    "lng": -81.3792,
+    "price_level": 2,
+    "rating": 4.6,
+    "review_count": 812,
+    "tags": [
+      "tropical",
+      "seafood",
+      "cocktails"
+    ],
+    "photo": "/img/placeholder1.png",
+    "hours": "11:00\u201322:00",
+    "vibes": [
+      "lively",
+      "date-night"
+    ],
+    "diet": [
+      "gluten-free options"
+    ]
+  },
+  {
+    "place_id": "r2",
+    "name": "Noodle Nebula",
+    "city": "Orlando, FL",
+    "lat": 28.541,
+    "lng": -81.377,
+    "price_level": 1,
+    "rating": 4.4,
+    "review_count": 231,
+    "tags": [
+      "asian",
+      "ramen"
+    ],
+    "photo": "/img/placeholder2.png",
+    "hours": "12:00\u201321:00",
+    "vibes": [
+      "casual"
+    ],
+    "diet": [
+      "vegetarian friendly"
+    ]
+  },
+  {
+    "place_id": "r3",
+    "name": "La Abuela Cocina",
+    "city": "Miami, FL",
+    "lat": 25.7617,
+    "lng": -80.1918,
+    "price_level": 2,
+    "rating": 4.7,
+    "review_count": 1543,
+    "tags": [
+      "latin",
+      "cuban"
+    ],
+    "photo": "/img/placeholder3.png",
+    "hours": "10:00\u201323:00",
+    "vibes": [
+      "family",
+      "lively"
+    ],
+    "diet": [
+      "vegetarian friendly",
+      "gluten-free options"
+    ]
+  },
+  {
+    "place_id": "r4",
+    "name": "Green Garden Bowls",
+    "city": "Miami, FL",
+    "lat": 25.764,
+    "lng": -80.192,
+    "price_level": 1,
+    "rating": 4.3,
+    "review_count": 412,
+    "tags": [
+      "salads",
+      "healthy"
+    ],
+    "photo": "/img/placeholder1.png",
+    "hours": "10:00\u201320:00",
+    "vibes": [
+      "quiet"
+    ],
+    "diet": [
+      "vegan options",
+      "gluten-free options"
+    ]
+  },
+  {
+    "place_id": "r5",
+    "name": "Citrus & Smoke BBQ",
+    "city": "Orlando, FL",
+    "lat": 28.54,
+    "lng": -81.38,
+    "price_level": 2,
+    "rating": 4.5,
+    "review_count": 980,
+    "tags": [
+      "bbq",
+      "southern"
+    ],
+    "photo": "/img/placeholder2.png",
+    "hours": "11:00\u201322:00",
+    "vibes": [
+      "family",
+      "lively"
+    ],
+    "diet": []
+  }
+]

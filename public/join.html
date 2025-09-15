@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FeedHer — Swipe</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <h1>FeedHer</h1>
+  <p class="tag">Help the group pick a restaurant</p>
+</header>
+
+<main class="card">
+  <div id="joinBlock">
+    <label>Your name (optional)
+      <input type="text" id="name" placeholder="e.g., Michelle">
+    </label>
+    <button id="joinBtn">Join Session</button>
+  </div>
+
+  <div id="swipeBlock" class="hidden">
+    <div id="meta"></div>
+    <div id="card">
+      <img id="photo" alt="restaurant photo">
+      <h2 id="rname"></h2>
+      <p id="rcity"></p>
+      <p id="rtags"></p>
+      <p id="rmeta"></p>
+    </div>
+    <div class="actions">
+      <button id="passBtn">Pass</button>
+      <button id="likeBtn">Like</button>
+    </div>
+    <div id="status"></div>
+  </div>
+</main>
+
+<footer>© FeedHer MVP</footer>
+
+<script src="/join.js"></script>
+</body>
+</html>

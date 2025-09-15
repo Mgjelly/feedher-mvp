@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FeedHer — Start a Session</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>FeedHer</h1>
+    <p class="tag">Swipe, match, eat — together.</p>
+  </header>
+
+  <main class="card">
+    <h2>Create a session</h2>
+    <form id="createForm">
+      <label>City/Area
+        <input type="text" id="city" placeholder="e.g., Orlando, FL" required>
+      </label>
+      <label>Deadline (minutes)
+        <input type="number" id="deadline" min="5" max="240" value="60">
+      </label>
+
+      <fieldset>
+        <legend>Filters (optional)</legend>
+        <label><input type="checkbox" value="gluten-free options" class="diet"> Gluten‑free options</label>
+        <label><input type="checkbox" value="vegan options" class="diet"> Vegan options</label>
+        <label><input type="checkbox" value="vegetarian friendly" class="diet"> Vegetarian friendly</label>
+        <label><input type="checkbox" value="quiet" class="vibe"> Quiet</label>
+        <label><input type="checkbox" value="lively" class="vibe"> Lively</label>
+        <label><input type="checkbox" value="date-night" class="vibe"> Date‑night</label>
+      </fieldset>
+
+      <button type="submit">Create</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <p>Invite link:</p>
+      <div class="invite">
+        <input id="inviteUrl" readonly>
+        <button id="copyBtn">Copy</button>
+      </div>
+      <p><a id="openLink" href="#">Open session</a></p>
+    </div>
+  </main>
+
+  <footer>© FeedHer MVP</footer>
+
+  <script src="/index.js"></script>
+</body>
+</html>
